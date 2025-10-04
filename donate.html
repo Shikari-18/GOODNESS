@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate - Goodness Mbia.D Foundation</title>
+    <link rel="stylesheet" href="donate.css" />
+    <link rel="icon" href="/images/logo.PNG" />
+  </head>
+  <body>
+    <nav class="payment-nav">
+      <div class="payment-nav-container">
+        <button class="toggle-btn" onclick="toggleMenu()">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">🏠 Home</a>
+          <a href="about.html">ℹ️ About</a>
+          <a href="blog.html">📝 Blog</a>
+          <a href="contact.html">📧 Contact</a>
+          <a href="donate.html">💸 Donate</a>
+        </div>
+        <button class="method-toggle-btn" onclick="togglePaymentMethods()">
+          💳 Payment Methods ▼
+        </button>
+        <div class="payment-methods-dropdown" id="paymentMethods">
+          <a href="bank transfer.html">🌍 Bank Transfer</a>
+          <a href="momo.html">📱 Mobile Money</a>
+          <a href="wave.html"
+            ><img src="/images/wave.png" alt="" /> Wave Mobile Money</a
+          >
+          <a href="online-payment.html">💳 Online Payment</a>
+          <a href="crypto currency page.html">🪙 Cryptocurrency</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <h1>Make a Difference Today</h1>
+      <p>
+        Your donation helps us empower communities, educate children, and create
+        lasting change in the society.
+      </p>
+    </div>
+
+    <div class="container">
+      <div class="impact-section">
+        <h2>Your Impact</h2>
+        <p>
+          Every donation, no matter the size, makes a real difference in the
+          lives of those we serve. Here's how your contribution helps:
+        </p>
+
+        <div class="impact-cards">
+          <div class="impact-card">
+            <div class="icon">📚</div>
+            <h3>Education</h3>
+            <p>
+              Provide scholarships, books, and learning materials to
+              underprivileged children
+            </p>
+          </div>
+
+          <div class="impact-card">
+            <div class="icon">💼</div>
+            <h3>Empowerment</h3>
+            <p>
+              Fund vocational training and entrepreneurship programs for youth
+              and women
+            </p>
+          </div>
+
+          <div class="impact-card">
+            <div class="icon">🏘️</div>
+            <h3>Community</h3>
+            <p>
+              Support infrastructure, sanitation, and environmental
+              sustainability projects
+            </p>
+          </div>
+
+          <div class="impact-card">
+            <div class="icon">❤️</div>
+            <h3>Advocacy</h3>
+            <p>
+              Champion the rights and welfare of vulnerable groups in our
+              society
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-box">
+        <h3>Ready to Make an Impact?</h3>
+        <p>
+          Contact us today to discuss your donation or learn more about how you
+          can support our mission
+        </p>
+        <a href="mailto:goodnessmbiadfoundation@gmail.com">Get in Touch</a>
+      </div>
+
+      <div class="other-ways">
+        <h3>Other Ways to Support</h3>
+        <ul>
+          <li>
+            Become a monthly recurring donor to provide consistent support
+          </li>
+          <li>Donate goods, books, or educational materials</li>
+          <li>Sponsor a child's education for a year</li>
+          <li>Partner with us on specific projects or initiatives</li>
+          <li>Volunteer your time and expertise</li>
+          <li>Spread the word about our work on social media</li>
+          <li>Organize a fundraising event in your community</li>
+        </ul>
+      </div>
+
+      <div class="contact-info">
+        <h3>Questions About Donating?</h3>
+        <p>We're here to help! Reach out to us:</p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:goodnessmbiadfoundation@gmail.com"
+            >goodnessmbiadfoundation@gmail.com</a
+          >
+        </p>
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+233598970549">(233) 059 897 0549</a>
+        </p>
+
+        <p style="margin-top: 20px; color: #666; font-size: 0.95em">
+          All donations are used solely for the Foundation's charitable
+          objectives. We are committed to transparency and accountability.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        const navLinks = document.getElementById("navLinks");
+        navLinks.classList.toggle("active");
+      }
+
+      function togglePaymentMethods() {
+        const paymentMethods = document.getElementById("paymentMethods");
+        paymentMethods.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

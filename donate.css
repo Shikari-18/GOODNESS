@@ -1,0 +1,744 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.payment-nav {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 20px;
+}
+
+.payment-nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.toggle-btn {
+  display: none;
+  font-size: 1.5em;
+  background: none;
+  border: none;
+  color: #0066a1;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.payment-nav a {
+  background: #f8f9fa;
+  color: #0066a1;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.payment-nav a:hover {
+  background: #0066a1;
+  color: white;
+  border-color: #0066a1;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .toggle-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .payment-nav-container {
+    gap: 10px;
+  }
+
+  .payment-nav a {
+    padding: 10px 15px;
+    font-size: 0.9em;
+    display: block;
+    text-align: center;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0066a1 0%, #0099cc 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+}
+
+.hero p {
+  font-size: 1.3em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 1.1em;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.impact-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.impact-section h2 {
+  color: #0066a1;
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+}
+
+.impact-section p {
+  font-size: 1.1em;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+@media (max-width: 768px) {
+  .impact-section h2 {
+    font-size: 1.6em;
+  }
+}
+
+.impact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.impact-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.impact-card .icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.impact-card h3 {
+  color: #0066a1;
+  margin-bottom: 10px;
+  font-size: 1.4em;
+}
+
+.impact-card p {
+  color: #555;
+}
+
+.donation-methods {
+  margin-bottom: 60px;
+}
+
+.donation-methods h2 {
+  color: #0066a1;
+  font-size: 2.2em;
+  margin-bottom: 30px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .donation-methods h2 {
+    font-size: 1.6em;
+  }
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.method-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #8dc63f;
+}
+
+.method-card h3 {
+  color: #0066a1;
+  font-size: 1.6em;
+  margin-bottom: 20px;
+}
+
+.method-card p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.method-card .detail {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 10px 0;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.method-card .detail strong {
+  color: #0066a1;
+  display: block;
+  margin-bottom: 5px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, #8dc63f 0%, #7ab32e 100%);
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.cta-box h3 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.cta-box p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.cta-box a {
+  display: inline-block;
+  background: white;
+  color: #0066a1;
+  padding: 15px 40px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: transform 0.3s ease;
+}
+
+.cta-box a:hover {
+  transform: scale(1.05);
+}
+
+.other-ways {
+  background: #f8f9fa;
+  padding: банку;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.payment-nav {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 20px;
+}
+
+.payment-nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.toggle-btn {
+  display: none;
+  font-size: 1.5em;
+  background: none;
+  border: none;
+  color: #0066a1;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.payment-nav a {
+  background: #f8f9fa;
+  color: #0066a1;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.payment-nav a:hover {
+  background: #0066a1;
+  color: white;
+  border-color: #0066a1;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .toggle-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .payment-nav-container {
+    gap: 10px;
+  }
+
+  .payment-nav a {
+    padding: 10px 15px;
+    font-size: 0.9em;
+    display: block;
+    text-align: center;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0066a1 0%, #0099cc 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+}
+
+.hero p {
+  font-size: 1.3em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 1.1em;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.impact-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.impact-section h2 {
+  color: #0066a1;
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+}
+
+.impact-section p {
+  font-size: 1.1em;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+@media (max-width: 768px) {
+  .impact-section h2 {
+    font-size: 1.6em;
+  }
+}
+
+.impact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.impact-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.impact-card .icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.impact-card h3 {
+  color: #0066a1;
+  margin-bottom: 10px;
+  font-size: 1.4em;
+}
+
+.impact-card p {
+  color: #555;
+}
+
+.donation-methods {
+  margin-bottom: 60px;
+}
+
+.donation-methods h2 {
+  color: #0066a1;
+  font-size: 2.2em;
+  margin-bottom: 30px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .donation-methods h2 {
+    font-size: 1.6em;
+  }
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.method-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #8dc63f;
+}
+
+.method-card h3 {
+  color: #0066a1;
+  font-size: 1.6em;
+  margin-bottom: 20px;
+}
+
+.method-card p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.method-card .detail {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 10px 0;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.method-card .detail strong {
+  color: #0066a1;
+  display: block;
+  margin-bottom: 5px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, #8dc63f 0%, #7ab32e 100%);
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.cta-box h3 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.cta-box p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.cta-box a {
+  display: inline-block;
+  background: white;
+  color: #0066a1;
+  padding: 15px 40px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: transform 0.3s ease;
+}
+
+.cta-box a:hover {
+  transform: scale(1.05);
+}
+
+.other-ways {
+  background: #f8f9fa;
+  padding: 40px;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+.other-ways h3 {
+  color: #0066a1;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.other-ways ul {
+  list-style: none;
+  padding: 0;
+}
+
+.other-ways ul li {
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.1em;
+}
+
+.other-ways ul li:before {
+  content: "✓ ";
+  color: #8dc63f;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.contact-info {
+  text-align: center;
+  margin-top: 60px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h3 {
+  color: #0066a1;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  color: #555;
+}
+
+.contact-info a {
+  color: #0066a1;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-info a:hover {
+  color: #8dc63f;
+}
+
+.nav-links img {
+  width: 30px;
+}
+.method-toggle-btn {
+  background: #f8f9fa;
+  color: #0066a1;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: 2px solid transparent;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.method-toggle-btn:hover {
+  background: #0066a1;
+  color: white;
+  border-color: #0066a1;
+  transform: translateY(-2px);
+}
+.payment-nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: relative;
+}
+
+.method-toggle-btn {
+  background: #f8f9fa;
+  color: #0066a1;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: 2px solid transparent;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  margin-left: auto;
+}
+
+.method-toggle-btn:hover {
+  background: #0066a1;
+  color: white;
+  border-color: #0066a1;
+  transform: translateY(-2px);
+}
+
+.payment-methods-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 300px;
+  flex-direction: column;
+  background: white;
+  padding: 10px;
+  gap: 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  z-index: 999;
+}
+
+.payment-methods-dropdown.active {
+  display: flex;
+}
+
+.payment-methods-dropdown a {
+  background: #f8f9fa;
+  color: #0066a1;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  text-align: center;
+}
+
+.payment-methods-dropdown a:hover {
+  background: #0066a1;
+  color: white;
+  border-color: #0066a1;
+  transform: translateY(-2px);
+}
+
+.payment-methods-dropdown img {
+  width: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+}

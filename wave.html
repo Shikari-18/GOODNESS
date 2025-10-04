@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wave Mobile Money - Goodness Mbia.D Foundation</title>
+    <link rel="stylesheet" href="wave.css" />
+    <link rel="icon" href="/images/logo.PNG" />
+  </head>
+  <body>
+    <div class="back-nav">
+      <a href="donate.html">← Back to All Payment Methods</a>
+    </div>
+
+    <div class="hero">
+      <h1><img src="/images/wave.png" alt="" /> Wave Mobile Money</h1>
+      <p>Support our mission with a secure Wave transfer</p>
+    </div>
+
+    <div class="container">
+      <div class="main-card">
+        <div class="bank-icon"><img src="/images/wave.png" alt="" /></div>
+
+        <h2 style="text-align: center; color: #0066a1; margin-bottom: 30px">
+          Transfer Details
+        </h2>
+
+        <div class="detail-box">
+          <h3>Wave Account Phone Number</h3>
+          <div class="value">+233 54 464 1905</div>
+          <button
+            class="copy-btn"
+            onclick="copyToClipboard('+233 54 464 1905', event)"
+          >
+            Copy Phone Number
+          </button>
+        </div>
+
+        <div class="detail-box">
+          <h3>Account Name</h3>
+          <div class="value" style="font-size: 1.4em">Goodness mbia Daniel</div>
+        </div>
+
+        <div class="info-alert">
+          <strong>Important:</strong>Please transfer with narration.
+        </div>
+      </div>
+
+      <div class="instructions">
+        <h2>How to Donate via Wave Mobile Money</h2>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Open the Wave App</h3>
+            <p>Launch the Wave mobile app on your device</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Select Send Money</h3>
+            <p>Choose the "Send Money" option in the app</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Enter Recipient Details</h3>
+            <p>
+              Phone Number: +233 54 464 1905, Name: Goodness Mbia.D Foundation
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Enter Amount</h3>
+            <p>
+              Type the amount you wish to donate (any amount is appreciated)
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3>Add Reference</h3>
+            <p>Include "Donation" or your name in the note field</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h3>Confirm Transfer</h3>
+            <p>Review details and confirm the transaction</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h3>Save Your Receipt</h3>
+            <p>Keep the confirmation for your records</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Need Help?</h3>
+        <p>
+          If you encounter any issues with your donation, please contact us:
+        </p>
+        <p>
+          <strong>Phone:</strong> <a href="tel:+233598970549">059 897 0549</a>
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:goodnessmbiadfoundation@gmail.com"
+            >goodnessmbiadfoundation@gmail.com</a
+          >
+        </p>
+        <p style="margin-top: 20px; font-size: 0.95em">
+          Thank you for your generosity! Your donation will directly impact
+          lives in our community.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function copyToClipboard(text, event) {
+        navigator.clipboard
+          .writeText(text)
+          .then(function () {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = "Copied!";
+            btn.style.background = "#8DC63F";
+            setTimeout(function () {
+              btn.textContent = originalText;
+              btn.style.background = "#0066A1";
+            }, 2000);
+          })
+          .catch(function (err) {
+            alert("Failed to copy: " + err);
+          });
+      }
+    </script>
+  </body>
+</html>

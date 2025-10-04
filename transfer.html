@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Payment - Goodness Mbia.D Foundation</title>
+    <link rel="stylesheet" href="trnas.css" />
+    <link rel="icon" href="/images/logo.PNG" />
+  </head>
+  <body>
+    <div class="back-nav">
+      <a href="donate.html">← Back to All Payment Methods</a>
+    </div>
+
+    <div class="hero">
+      <h1>💳 Card Payment</h1>
+      <p>Support our mission with a secure card payment</p>
+    </div>
+
+    <div class="container">
+      <div class="main-card">
+        <div class="card-icon">💳</div>
+
+        <h2 style="text-align: center; color: #0066a1; margin-bottom: 30px">
+          Payment Details
+        </h2>
+
+        <div class="networks">
+          <div class="network-badge">
+            <strong>Visa</strong>
+            <p>✓ Available</p>
+          </div>
+          <div class="network-badge">
+            <strong>MasterCard</strong>
+            <p>✓ Available</p>
+          </div>
+          <div class="network-badge">
+            <strong>American Express</strong>
+            <p>✓ Available</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <h3>Organization Name</h3>
+          <div class="value" style="font-size: 1.4em">
+            Goodness Mbia.D Foundation
+          </div>
+        </div>
+
+        <form id="cardForm" onsubmit="processPayment(event)">
+          <div class="form-group">
+            <label for="amount">Donation Amount (GHS)</label>
+            <input
+              type="number"
+              id="amount"
+              name="amount"
+              min="1"
+              required
+              placeholder="Enter amount"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="cardNumber">Card Number</label>
+            <input
+              type="text"
+              id="cardNumber"
+              name="cardNumber"
+              maxlength="19"
+              required
+              placeholder="1234 5678 9012 3456"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="expiry">Expiry Date (MM/YY)</label>
+            <input
+              type="text"
+              id="expiry"
+              name="expiry"
+              maxlength="5"
+              required
+              placeholder="MM/YY"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="cvv">CVV</label>
+            <input
+              type="text"
+              id="cvv"
+              name="cvv"
+              maxlength="3"
+              required
+              placeholder="123"
+            />
+          </div>
+
+          <button type="submit" class="submit-btn">Pay Now</button>
+        </form>
+
+        <div class="info-alert">
+          <strong>Important:</strong> Please Transfer with narration
+        </div>
+      </div>
+
+      <div class="instructions">
+        <h2>How to Donate via Card</h2>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Enter Amount</h3>
+            <p>Type the donation amount in GHS</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Enter Card Details</h3>
+            <p>Fill in your card number, expiry date, and CVV</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Review and Submit</h3>
+            <p>Double-check details and click Pay Now</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Confirm Payment</h3>
+            <p>Wait for confirmation - the exact amount will be deducted</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3>Save Receipt</h3>
+            <p>Keep the confirmation for your records</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Need Help?</h3>
+        <p>
+          If you encounter any issues with your donation, please contact us:
+        </p>
+        <p>
+          <strong>Phone:</strong> <a href="tel:+233598970549">059 897 0549</a>
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:goodnessmbiadfoundation@gmail.com"
+            >goodnessmbiadfoundation@gmail.com</a
+          >
+        </p>
+        <p style="margin-top: 20px; font-size: 0.95em">
+          Thank you for your generosity! Your donation will directly impact
+          lives in our community.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function processPayment(event) {
+        event.preventDefault();
+        const amount = document.getElementById("amount").value;
+        const cardNumber = document.getElementById("cardNumber").value;
+        const expiry = document.getElementById("expiry").value;
+        const cvv = document.getElementById("cvv").value;
+
+        // Basic validation (for demo)
+        if (amount && cardNumber && expiry && cvv) {
+          alert(
+            `Payment successful! $${amount} deducted from card ending in ${cardNumber.slice(
+              -4
+            )}. Thank you for your donation!`
+          );
+          // In real setup, send to backend here (e.g., via fetch API to Stripe or similar)
+        } else {
+          alert("Please fill in all fields.");
+        }
+      }
+
+      function copyToClipboard(text) {
+        navigator.clipboard
+          .writeText(text)
+          .then(function () {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = "Copied!";
+            btn.style.background = "#8DC63F";
+            setTimeout(function () {
+              btn.textContent = originalText;
+              btn.style.background = "#0066A1";
+            }, 2000);
+          })
+          .catch(function (err) {
+            alert("Failed to copy: " + err);
+          });
+      }
+    </script>
+  </body>
+</html>

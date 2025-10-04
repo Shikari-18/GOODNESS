@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cryptocurrency Payment - Goodness Mbia.D Foundation</title>
+    <link rel="stylesheet" href="crypto.css" />
+  </head>
+  <body>
+    <div class="back-nav">
+      <a href="donate.html">← Back to All Payment Methods</a>
+    </div>
+
+    <div class="hero">
+      <h1>₿ Cryptocurrency Payment</h1>
+      <p>Support our mission with a secure cryptocurrency donation</p>
+    </div>
+
+    <div class="container">
+      <div class="main-card">
+        <div class="crypto-icon">₿</div>
+
+        <h2 style="text-align: center; color: #0066a1; margin-bottom: 30px">
+          Payment Details
+        </h2>
+
+        <div class="networks">
+          <div class="network-badge">
+            <strong>Bitcoin (BTC)</strong>
+            <p>✓ Available</p>
+          </div>
+          <div class="network-badge">
+            <strong>Ethereum (ETH)</strong>
+            <p>✓ Available</p>
+          </div>
+          <div class="network-badge">
+            <strong>USDT (Tether)</strong>
+            <p>✓ Available</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <h3>Cryptocurrency Address</h3>
+          <div class="value">1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa</div>
+          <button
+            class="copy-btn"
+            onclick="copyToClipboard('1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa', event)"
+          >
+            Copy Address
+          </button>
+        </div>
+
+        <div class="detail-box">
+          <h3>Organization Name</h3>
+          <div class="value" style="font-size: 1.4em">
+            Goodness Mbia.D Foundation
+          </div>
+        </div>
+
+        <div class="info-alert">
+          <strong>Important:</strong> Please transfer with narration.
+        </div>
+      </div>
+
+      <div class="instructions">
+        <h2>How to Donate via Cryptocurrency</h2>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Open Your Crypto Wallet</h3>
+            <p>Use your Bitcoin, Ethereum, or USDT-compatible wallet app</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Select Cryptocurrency</h3>
+            <p>Choose BTC, ETH, or USDT from your wallet options</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Enter Recipient Address</h3>
+            <p>Input: <strong>1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa</strong></p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Enter Amount</h3>
+            <p>
+              Type the amount you wish to donate (any amount is appreciated)
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3>Add Reference (Optional)</h3>
+            <p>You can add "Donation" or your name in the transaction note</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h3>Confirm Transaction</h3>
+            <p>Review details and confirm the payment in your wallet</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h3>Save Your Receipt</h3>
+            <p>Keep the transaction ID or confirmation for your records</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Need Help?</h3>
+        <p>
+          If you encounter any issues with your donation, please contact us:
+        </p>
+        <p>
+          <strong>Phone:</strong> <a href="tel:+233598970549">059 897 0549</a>
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:goodnessmbiadfoundation@gmail.com"
+            >goodnessmbiadfoundation@gmail.com</a
+          >
+        </p>
+        <p style="margin-top: 20px; font-size: 0.95em">
+          Thank you for your generosity! Your donation will directly impact
+          lives in our community.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function copyToClipboard(text, event) {
+        navigator.clipboard
+          .writeText(text)
+          .then(function () {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = "Copied!";
+            btn.style.background = "#8DC63F";
+            setTimeout(function () {
+              btn.textContent = originalText;
+              btn.style.background = "#0066A1";
+            }, 2000);
+          })
+          .catch(function (err) {
+            alert("Failed to copy: " + err);
+          });
+      }
+    </script>
+  </body>
+</html>
